@@ -4,6 +4,7 @@ export const POST_TYPES = [
   "retrospective",
   "collection",
   "editorial",
+  "release",
 ] as const;
 
 export type PostType = (typeof POST_TYPES)[number];

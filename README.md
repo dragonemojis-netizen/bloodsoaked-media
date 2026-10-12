@@ -53,7 +53,7 @@ Your article body in Markdown.
 | `date` | yes | ISO date `YYYY-MM-DD` |
 | `excerpt` | yes | string |
 | `category` | yes | `games`, `film`, `television`, `music`, `culture` |
-| `type` | yes | `review`, `essay`, `retrospective`, `collection`, `editorial` |
+| `type` | yes | `review`, `essay`, `retrospective`, `collection`, `editorial`, `release` |
 | `tags` | yes | string array |
 | `featured` | no | boolean — surfaces on home |
 | `verdict` | no | reviews only — see below |

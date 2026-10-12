@@ -17,6 +17,7 @@ function typeLabel(type: PostMeta["type"]) {
     retrospective: "Retrospective",
     collection: "Collection",
     editorial: "Editorial",
+    release: "Release",
   };
   return labels[type];
 }

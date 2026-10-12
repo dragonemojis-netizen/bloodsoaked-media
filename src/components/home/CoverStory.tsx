@@ -16,8 +16,14 @@ export function CoverStory({ post }: CoverStoryProps) {
 
       <div className="relative z-10">
         <div className="flex flex-wrap items-center gap-2">
-          <MediaArtifact label="Cover Feature" variant="accent" />
-          <MediaArtifact label="Now Reading" variant="vhs" />
+          <MediaArtifact
+            label={post.type === "release" ? "New Release" : "Cover Feature"}
+            variant="accent"
+          />
+          <MediaArtifact
+            label={post.type === "release" ? "Download Inside" : "Now Reading"}
+            variant="vhs"
+          />
         </div>
 
         <h2 className="mt-5 font-serif text-2xl leading-[1.15] text-foreground md:text-[2.125rem]">
@@ -51,7 +57,7 @@ export function CoverStory({ post }: CoverStoryProps) {
         </div>
 
         <p className="mt-6 font-mono text-[0.65rem] uppercase tracking-[0.22em] text-accent-bright">
-          Read the feature →
+          {post.type === "release" ? "Get the release" : "Read the feature"} →
         </p>
       </div>
     </div>

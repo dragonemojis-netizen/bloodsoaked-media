@@ -28,6 +28,7 @@ function typeLabel(type: Post["type"]) {
     retrospective: "Retrospective",
     collection: "Collection Feature",
     editorial: "Editorial",
+    release: "Release",
   };
   return labels[type];
 }
