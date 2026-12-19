@@ -22,6 +22,7 @@ tags:
     "android",
   ]
 featured: true
+editorPick: true
 author: "Dakota G."
 coverImage: "/images/articles/p4g-thor-companion/p4g-header.jpg"
 resourceLink:
