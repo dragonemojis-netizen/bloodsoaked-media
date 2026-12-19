@@ -52,7 +52,9 @@ function resolveFilePath(slug: string): string | null {
 
 async function markdownToHtml(markdown: string): Promise<string> {
   const result = await remark().use(html).process(markdown);
-  return result.toString();
+  // Body images load only as the reader scrolls near them, so long posts don't
+  // pull every image (and its bandwidth) on first view.
+  return result.toString().replace(/<img /g, '<img loading="lazy" decoding="async" ');
 }
 
 function sortByDateDesc<T extends { date: string }>(posts: T[]): T[] {
